@@ -1,0 +1,65 @@
+@media (max-width: 1200px) {
+  .navlinks {
+    display: none;
+  }
+  .sub {
+    display: none;
+  }
+
+  .side-nav img {
+    display: block;
+  }
+}
+
+@media (max-width: 992px) {
+  .main {
+    flex-direction: column;
+  }
+  .main-img {
+    width: 100%;
+  }
+
+  .latest-body {
+    width: 100%;
+  }
+
+  .articles {
+    flex-direction: column;
+    flex-wrap: wrap;
+  }
+
+  .article {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  .art-cont {
+    flex-direction: column;
+  }
+  .Categ-trend {
+    width: 100%;
+  }
+
+  .auth-cards {
+    flex-direction: column;
+    flex-wrap: wrap;
+  }
+  .card {
+    width: 100%;
+  }
+  .comun-content {
+    flex-direction: column;
+    flex-wrap: wrap;
+  }
+
+  .main-footer {
+    flex-direction: column;
+    flex-wrap: wrap;
+  }
+
+  .rights {
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+}
